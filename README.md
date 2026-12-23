@@ -13,7 +13,7 @@ Live Website: [https://svl550.github.io/dev-tools-hub/](https://svl550.github.io
 - **UUID & Secret Key Generator**: RFC 4122 UUID v4, 32-byte API hex keys, and high-entropy passwords via unbiased rejection sampling.
 - **HTML & CSS Beautifier**: Lexical-tokenized HTML beautifier and CSS minifier/formatter.
 - **SpamShield Email & Fraud Checker**: Live syntax, MX record, and disposable burner domain verification (connects to SpamShield Cloud API).
-- **Global SaaS & Startups Directory 2026**: Interactive directory of tech companies, tech stacks, and funding stages.
+- **Software Companies Directory 2026**: Searchable sample of 100 real companies sourced from Wikidata (CC0).
 
 ## Privacy & Security
 - Local tools execute strictly client-side using native browser APIs with zero telemetry and zero server storage.

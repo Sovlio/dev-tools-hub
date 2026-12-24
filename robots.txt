@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://svl550.github.io/dev-tools-hub/sitemap.xml
+Sitemap: https://sovlio.github.io/dev-tools-hub/sitemap.xml
